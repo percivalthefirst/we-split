@@ -1,0 +1,6 @@
+{
+  "name": "We Split",
+  "description": "An elegant, group-centric expense-sharing app for trips and budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
